@@ -1,0 +1,102 @@
+name: omra_track
+description: "A complete assistant for senior pilgrims - Omra Track with health, medication, prayer, and voice features."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+  
+  # Firebase dependencies
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+  
+  # Google Maps
+  google_maps_flutter: ^2.9.0
+  
+  # Geolocation
+  geolocator: ^13.0.1
+  location: 6.0.2
+  
+  # QR Code - Using mobile_scanner instead of qr_code_scanner
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+  
+  # URL launcher for phone calls
+  url_launcher: ^6.3.1
+  
+  # Permissions
+  permission_handler: ^11.3.1
+  
+  # HTTP requests
+  http: ^1.2.2
+  
+  # State management
+  provider: ^6.1.2
+  
+  # UI components
+  flutter_svg: ^2.0.10+1
+  
+  # NEW DEPENDENCIES FOR ENHANCED FEATURES
+  # Local notifications
+  flutter_local_notifications: ^17.2.4
+  
+  # Local database
+  sqflite: ^2.4.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Charts
+  fl_chart: ^0.66.2
+  
+  # Health monitoring - Updated version
+  health: ^13.2.1
+  
+  # Prayer times - Using adhan_dart instead of adhan
+  adhan_dart: ^1.2.0
+  
+  # Voice features
+  flutter_tts: ^4.2.3
+  speech_to_text: 7.3.0
+  
+  # Internationalization - Using version compatible with flutter_localizations
+  intl: any
+  
+  # Path provider for local storage
+  path_provider: ^2.1.5
+  
+  # Shared preferences
+  shared_preferences: ^2.5.3
+  
+  # Timezone
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/langs/
+    - assets/audio/
+
+  fonts:
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic-Regular.ttf
+        - asset: assets/fonts/NotoKufiArabic-Bold.ttf
+          weight: 700
